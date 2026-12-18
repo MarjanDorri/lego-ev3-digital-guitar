@@ -149,15 +149,9 @@ The mechanical construction was based on the existing EL3CTRIC GUITAR LEGO build
 
 
 <p align="center">
-  <img src="guitar.jpeg" width="350" alt="LEGO EV3 Digital Electric Guitar">
+  <img src="guitar.jpeg.jpg" width="350" alt="LEGO EV3 Digital Electric Guitar">
 </p>
 <p align="center">
   <em>Our LEGO EV3 digital guitar prototype at RWTH Aachen University.</em>
 </p>
-
-- More realistic guitar sound synthesis
-- Additional selectable audio effects
-
----
-
-Developed with MATLAB, LEGO Mindstorms EV3 and teamwork.
+ATLAB, LEGO Mindstorms EV3 and teamwork.
